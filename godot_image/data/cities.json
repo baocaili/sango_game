@@ -1,0 +1,22 @@
+[
+	{ "id": "tianshui", "name": "天水", "x": -468, "y": -221, "kind": "BIG" },
+	{ "id": "north_middle", "name": "北原镇", "x": -377, "y": -150, "kind": "MIDDLE" },
+	{ "id": "northeast_small", "name": "东关驿", "x": 80, "y": -240, "kind": "SMALL" },
+	{ "id": "east_capital", "name": "东都", "x": 380, "y": -160, "kind": "BIG" },
+	{ "id": "far_east_tiny", "name": "渔寮", "x": 460, "y": -40, "kind": "TINY" },
+	{ "id": "river_tiny_1", "name": "河湾", "x": 260, "y": -80, "kind": "TINY" },
+	{ "id": "river_small", "name": "临河镇", "x": 40, "y": -120, "kind": "SMALL" },
+	{ "id": "central_middle", "name": "中府", "x": -40, "y": -20, "kind": "MIDDLE" },
+	{ "id": "central_tiny", "name": "茶亭", "x": 120, "y": 20, "kind": "TINY" },
+	{ "id": "west_fort", "name": "西垒", "x": -460, "y": 20, "kind": "MIDDLE" },
+	{ "id": "west_small", "name": "西郭", "x": -320, "y": 60, "kind": "SMALL" },
+	{ "id": "southwest_big", "name": "南雍", "x": -400, "y": 200, "kind": "BIG" },
+	{ "id": "south_middle", "name": "南津", "x": -200, "y": 220, "kind": "MIDDLE" },
+	{ "id": "south_port", "name": "南浦港", "x": 20, "y": 240, "kind": "SMALL" },
+	{ "id": "southeast_tiny", "name": "沙角", "x": 220, "y": 200, "kind": "TINY" },
+	{ "id": "east_mine", "name": "东矿场", "x": 400, "y": 120, "kind": "SMALL" },
+	{ "id": "bay_tiny", "name": "湾口", "x": 300, "y": 160, "kind": "TINY" },
+	{ "id": "hill_middle", "name": "丘城", "x": -100, "y": -140, "kind": "MIDDLE" },
+	{ "id": "plains_small", "name": "平野集", "x": -260, "y": -40, "kind": "SMALL" },
+	{ "id": "border_tiny", "name": "边亭", "x": -60, "y": 180, "kind": "TINY" }
+]
